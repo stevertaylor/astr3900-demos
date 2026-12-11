@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ASTR 3900/8090 has moved</title>
+<link rel="canonical" href="https://stevertaylor.github.io/astr3900-8090/">
+<script>
+// The course site moved from /astr3900-demos/ to /astr3900-8090/. Send the visitor to the
+// same page at the new address, keeping the rest of the path, the query and the #hash
+// (the hub uses the hash to open a demo). This file is also served as 404.html, so it
+// catches every old link, not just the home page.
+(function () {
+  var oldBase = '/astr3900-demos', newBase = '/astr3900-8090';
+  var p = location.pathname;
+  var rest = p.indexOf(oldBase) === 0 ? p.slice(oldBase.length) : '/';
+  if (rest.charAt(0) !== '/') rest = '/' + rest;
+  location.replace(newBase + rest + location.search + location.hash);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://stevertaylor.github.io/astr3900-8090/"></noscript>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:560px;margin:18vh auto;padding:0 24px;line-height:1.5;color:#222}
+a{color:#0b57d0}
+</style>
+</head>
+<body>
+<h1>The ASTR 3900/8090 site has moved</h1>
+<p>The course materials are now at
+<a href="https://stevertaylor.github.io/astr3900-8090/">https://stevertaylor.github.io/astr3900-8090/</a>.
+You should be taken there automatically.</p>
+</body>
+</html>
